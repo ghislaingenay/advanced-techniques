@@ -10,6 +10,7 @@ import {
 } from "three/examples/jsm/Addons.js";
 
 const gui = new GUI();
+gui.hide();
 const canvas = document.querySelector<HTMLCanvasElement>("#webgl");
 if (!canvas) {
   throw new Error("Canvas element not found");
