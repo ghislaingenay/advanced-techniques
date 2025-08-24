@@ -2,7 +2,6 @@ import * as THREE from "three";
 import GUI from "lil-gui";
 import RAPIER, { ActiveEvents, ColliderSet } from "@dimforge/rapier3d";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
-import { exp, materialSheen } from "three/tsl";
 
 const hitSound = new Audio("/physics/sounds/hit.mp3");
 
@@ -14,6 +13,7 @@ const playHitSound = () => {
 const dynamicBodies: { mesh: THREE.Object3D; body: RAPIER.RigidBody }[] = [];
 const fixedBodies: { mesh: THREE.Object3D; body: RAPIER.RigidBody }[] = [];
 const gui = new GUI();
+gui.hide();
 const canvas = document.querySelector<HTMLCanvasElement>("#webgl");
 if (!canvas) {
   throw new Error("Canvas element not found");
